@@ -1,0 +1,9 @@
+! Title: CJMorley uBlock filters
+! Website layout customisations
+
+! Spiceworks Cloud Help Desk - navigation and empty advertising space
+on.spiceworks.com##.lean-navbar-drawer__menu
+on.spiceworks.com##.dark\:tw-bg-earl-900.lean-navbar-drawer
+on.spiceworks.com##.user-menu-avatar-wrapper
+on.spiceworks.com##[data-pogo="sidebar"]
+on.spiceworks.com##.tw-shadow-pane-divider > .tw-flex.tw-w-full.tw-flex-col > .v-row.v-row--no-gutters.justify-center:empty
