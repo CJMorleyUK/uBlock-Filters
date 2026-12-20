@@ -11,3 +11,8 @@ on.spiceworks.com##.tw-shadow-pane-divider > .tw-flex.tw-w-full.tw-flex-col > .v
 ! 10 Dec 2026 - Your Local Guardian
 www.yourlocalguardian.co.uk##.desktop-standard-leaderboard.block-bottom-margin.mar-leaderboard--top
 www.yourlocalguardian.co.uk##div.article-row-container__column:nth-of-type(3)
+
+! -----------------
+
+! Custom domain blocking
+ultimatesurferprotector.com
