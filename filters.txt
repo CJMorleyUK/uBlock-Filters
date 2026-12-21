@@ -8,6 +8,15 @@ on.spiceworks.com##.user-menu-avatar-wrapper
 on.spiceworks.com##[data-pogo="sidebar"]
 on.spiceworks.com###firstPanelDivticketsResizablePanels ~ .tw-z-10 > .tw-flex.tw-w-full.tw-flex-col > .v-row.v-row--no-gutters.justify-center:empty
 
+! Spiceworks – persistent comment editor and independent scrolling
+on.spiceworks.com##.ticket-history-scroll:style(display: flex !important; flex-direction: column !important; overflow: hidden !important; min-height: 0 !important;)
+on.spiceworks.com##.ticket-history-scroll > div:has(> #ticket-comment-form-top):style(display: contents !important;)
+on.spiceworks.com##.ticket-history-scroll > *, .ticket-history-scroll > div:has(> #ticket-comment-form-top) > *:style(flex-shrink: 0 !important;)
+on.spiceworks.com##.ticket-history-scroll > .ticket-entry:style(order: -3 !important; max-height: 25vh !important; overflow-y: auto !important;)
+on.spiceworks.com##.ticket-history-scroll .ticket-history-filter-tabs:style(order: -2 !important;)
+on.spiceworks.com###ticket-comment-form-top:style(order: -1 !important;)
+on.spiceworks.com##.ticket-history-scroll #ticket-comment-form-top + div:style(flex: 1 1 0 !important; min-height: 0 !important; overflow-y: auto !important;)
+
 ! 10 Dec 2026 - Your Local Guardian
 www.yourlocalguardian.co.uk##.desktop-standard-leaderboard.block-bottom-margin.mar-leaderboard--top
 www.yourlocalguardian.co.uk##div.article-row-container__column:nth-of-type(3)
