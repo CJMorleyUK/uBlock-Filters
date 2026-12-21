@@ -17,7 +17,7 @@ on.spiceworks.com##.ticket-history-scroll .ticket-history-filter-tabs:style(orde
 on.spiceworks.com###ticket-comment-form-top:style(order: -1 !important;)
 on.spiceworks.com##.ticket-history-scroll #ticket-comment-form-top + div:style(flex: 1 1 0 !important; min-height: 0 !important; overflow-y: auto !important;)
 
-! 10 Dec 2026 - Your Local Guardian
+! Your Local Guardian – advertising and layout customisations
 www.yourlocalguardian.co.uk##.desktop-standard-leaderboard.block-bottom-margin.mar-leaderboard--top
 www.yourlocalguardian.co.uk##div.article-row-container__column:nth-of-type(3)
 
