@@ -12,7 +12,7 @@ on.spiceworks.com###firstPanelDivticketsResizablePanels ~ .tw-z-10 > .tw-flex.tw
 on.spiceworks.com##.ticket-history-scroll:style(display: flex !important; flex-direction: column !important; overflow: hidden !important; min-height: 0 !important;)
 on.spiceworks.com##.ticket-history-scroll > div:has(> #ticket-comment-form-top):style(display: contents !important;)
 on.spiceworks.com##.ticket-history-scroll > *, .ticket-history-scroll > div:has(> #ticket-comment-form-top) > *:style(flex-shrink: 0 !important;)
-on.spiceworks.com##.ticket-history-scroll > .ticket-entry:style(order: -3 !important; max-height: 25vh !important; overflow-y: auto !important;)
+on.spiceworks.com##.ticket-history-scroll > .ticket-entry:style(order: -3 !important; height: calc-size(auto, min(size, 120px)); max-height: 35vh !important; resize: vertical !important; overflow-y: auto !important;)
 on.spiceworks.com##.ticket-history-scroll .ticket-history-filter-tabs:style(order: -2 !important;)
 on.spiceworks.com###ticket-comment-form-top:style(order: -1 !important;)
 on.spiceworks.com##.ticket-history-scroll #ticket-comment-form-top + div:style(flex: 1 1 0 !important; min-height: 0 !important; overflow-y: auto !important;)
