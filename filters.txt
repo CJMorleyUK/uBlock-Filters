@@ -25,6 +25,12 @@ on.spiceworks.com###ticket-comment-form-top textarea:not(.v-textarea__sizer):sty
 www.yourlocalguardian.co.uk##.desktop-standard-leaderboard.block-bottom-margin.mar-leaderboard--top
 www.yourlocalguardian.co.uk##div.article-row-container__column:nth-of-type(3)
 
+! M&S – click-only desktop navigation (1280px and wider)
+! Preserve the original labels and use the native explicit-open control.
+marksandspencer.com##nav[aria-label="Main navigation"] > [data-tab-id]:not([data-open="true"]) > [data-tab-panel]:matches-media((min-width: 1280px))
+marksandspencer.com##nav[aria-label="Main navigation"] [class*="gnav_tabHeading__"]:matches-media((min-width: 1280px)):style(position: relative !important;)
+marksandspencer.com##nav[aria-label="Main navigation"] button[class*="gnav_focusableTabPanelTrigger"]:matches-media((min-width: 1280px)):style(position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; z-index: 1 !important; cursor: pointer !important; background: transparent !important; border: 0 !important; margin: 0 !important; padding: 0 !important;)
+
 ! -----------------
 
 ! Custom domain blocking
